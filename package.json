@@ -1,0 +1,22 @@
+{
+  "name": "space-war",
+  "version": "1.0.0",
+  "description": "This is a little game done with phaserjs in order to practice and learn a bit of phaser js, it is a great library.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jotaoncode/space-war.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jotaoncode/space-war/issues"
+  },
+  "homepage": "https://github.com/jotaoncode/space-war#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
