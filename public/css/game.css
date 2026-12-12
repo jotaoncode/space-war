@@ -1,0 +1,79 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #02013f;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#bar {
+  flex: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 6px 16px;
+  color: #c9cbee;
+  font: 14px/24px sans-serif;
+  white-space: nowrap;
+}
+
+#bar div {
+  display: flex;
+  gap: 20px;
+}
+
+#bar kbd {
+  padding: 2px 7px;
+  border: 1px solid #6466b8;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  color: #ffffff;
+  font: bold 12px sans-serif;
+}
+
+#bar strong {
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+#bar img {
+  height: 18px;
+  vertical-align: -4px;
+}
+
+#lives img {
+  margin-right: 4px;
+}
+
+#lives .lost {
+  opacity: 0.2;
+}
+
+#game {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+#game canvas {
+  display: block;
+}
+
+/* Small windows: the keys are enough */
+@media (max-width: 900px) {
+  #bar { gap: 12px; padding: 6px 8px; }
+  #bar div { gap: 10px; }
+  #bar .label { display: none; }
+}
+
+@media (max-width: 580px) {
+  #bar { gap: 8px; padding: 6px; font-size: 12px; }
+  #bar div { gap: 6px; }
+  #bar kbd { padding: 2px 4px; font-size: 10px; }
+  #bar img { height: 12px; vertical-align: -2px; }
+  #lives img { margin-right: 1px; }
+}

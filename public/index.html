@@ -3,16 +3,24 @@
 <head>
     <title>Space War!</title>
     <meta charset="utf-8">
+    <link rel="stylesheet" href="css/game.css">
     <script src="vendors/system.js"></script>
 </head>
 <body>
-<div style="float:left;">
-  <p>To Move spaceship</p>
-  <p>use <strong>cursors</strong></p>
-  <p>To Fire</p>
-  <p>use <strong>spacebar</strong></p>
-  <p id="youloose" style="display:none;">You loose</p>
-  <p id="youwin" style="display:none;">You win score: <strong id="score"></strong></p>
+<div id="bar">
+  <div>
+    <span title="Move"><kbd>← ↑ ↓ →</kbd> <span class="label">Move</span></span>
+    <span title="Fire"><kbd>Space</kbd> <span class="label">Fire</span></span>
+    <span title="Dodge while moving"><kbd>Shift</kbd> <span class="label">Dodge</span></span>
+    <span title="Restart when the game ends"><kbd>R</kbd> <span class="label">Restart</span></span>
+    <span title="Full screen"><kbd>F</kbd> <span class="label">Full screen</span></span>
+  </div>
+  <div>
+    <span id="lives"><img src="assets/images/space_01.png" alt=""><img src="assets/images/space_01.png" alt=""><img src="assets/images/space_01.png" alt=""></span>
+    <span>Level <strong id="level"></strong></span>
+    <span>Wave <strong id="wave"></strong></span>
+    <span title="Enemies destroyed"><img src="assets/images/enemy.png" alt="Enemies destroyed"> <strong id="score"></strong></span>
+  </div>
 </div>
 <div id="game"></div>
 <script type="text/javascript">
@@ -21,4 +29,4 @@
   });
 </script>
 </body>
-</head>
+</html>
