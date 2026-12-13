@@ -9,4 +9,4 @@ MIT
 
 Juan José García
 
-www.jotaoncode.com
+https://jotaoncode.github.io/
